@@ -61,11 +61,7 @@ flutter create desafio_login
 cd desafio_login
 ```
 
-2. Abra o projeto no VS Code:
-
-```bash
-code .
-```
+2. **IMPORTANTE**: Não execute `code .` aqui, pois isso abriria outro contexto e perderia o ambiente Flutter configurado. Continue trabalhando no mesmo terminal e VS Code.
 
 ### Passo 5: Configurar Assets
 
@@ -415,10 +411,11 @@ class MyApp extends StatelessWidget {
 1. No terminal, execute:
 
 ```bash
-flutter run -d chrome
+flutter run -d web-server
 ```
 
-2. Aguarde a compilação e abertura no navegador
+2. Aguarde a compilação. O Flutter iniciará um servidor web local
+3. Acesse o endereço mostrado no terminal (geralmente `http://localhost:porta`)
 
 ### Passo 11: Funcionalidades
 
